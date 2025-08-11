@@ -16,20 +16,19 @@ body {
 
 img {
   margin: 20px auto;
-  opacity: 0.5;
   width: 15%;
   display: block;
 }
 
 h1 {
-  color: #ffffff;
+  color: #e9e0e0;
   font-size: 5rem;
   text-align: center;
   margin-top: 20px;
 }
 
 p {
-  color: #ffffff;
+  color: #e9e0e0;
   font-size: 2rem;
   margin-top: 50px;
   text-align: center;
@@ -42,7 +41,7 @@ p {
 }
 
 input::placeholder {
-  color: #ffffff;
+  color: #e9e0e0;
 }
 
 .input-min,
@@ -54,7 +53,7 @@ input::placeholder {
   border: none;
   color: white;
   font-size: 1.2rem;
-  width: 100px;
+  width: 150px;
   text-align: center;
 }
 
@@ -64,9 +63,9 @@ button {
   height: 50px;
   border-radius: 10px;
   border: none;
-  background: #495314;
+  background: #b8d61e;
   color: #ffffff;
-  box-shadow: 0 18px 40px 0 #3d461294;
+  box-shadow: 0 18px 40px 0 #d8e78b94;
   font-weight: 500;
   font-size: 30px;
   cursor: pointer;
