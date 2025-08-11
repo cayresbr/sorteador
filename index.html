@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Sorteador</title>
+  </head>
+  <body>
+
+    <img class="dados" src="assets/dice.png" alt="dice-image" />
+
+    <h1>Sorteador</h1>
+
+    <p>Sortear um número</p>
+
+    <div class="input">
+      <input placeholder="Sortear de:" class="input-min" type="number" />
+      <input placeholder="Até:" class="input-max" type="number" />
+    </div>
+
+    <button onclick="generateNumber()">Sortear</button>
+
+    <!-- alerta -->
+    <div id="custom-alert" class="alert" style="display: none;">
+      <div class="alert-content">
+        <span class="close-btn" onclick="closeAlert()">&times;</span>
+        <p id="alert-message">Este é um alerta personalizado!</p>
+      </div>
+    </div>
+
+  </body>
+  <script src="./script.js"></script>
+</html>
